@@ -192,7 +192,7 @@ class DistanceMapBasedRegistrationWidget(ScriptedLoadableModuleWidget):
     parametersFormLayout.addRow("",self.linearRegistrationRadio)
     parametersFormLayout.addRow("",self.deformableRegistrationRadio)
 
-    self.registrationModeGroup.connect('buttonClicked(int)',self.onVisualizationModeClicked)
+    self.registrationModeGroup.connect('idClicked(int)',self.onVisualizationModeClicked)
 
     #
     # Apply Button
